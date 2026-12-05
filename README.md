@@ -40,11 +40,6 @@ jupyter notebook notebooks/autoencodeur_ecg5000.ipynb
 ```
 Exécute les cellules dans l'ordre. Le chemin du fichier de données est relatif (`../data/ecg_final.txt`).
 
-## Limites
-- Le seuil est calculé à partir des erreurs des signaux normaux du **jeu de test** : l'évaluation est donc un peu optimiste. Il serait plus rigoureux de le fixer sur un jeu de validation séparé.
-- La validation pendant l'entraînement inclut des anomalies, et la perte de validation reste au-dessus de la perte d'entraînement.
-- Précision, rappel et F1 ne sont pas calculés ; seuls les taux de bonne classification sont affichés.
-- Les données sont un jeu public de référence : aucun cas d'usage clinique réel n'a été testé.
 
 ## Technologies
 Python, TensorFlow/Keras, scikit-learn, Pandas, NumPy, Matplotlib, Jupyter.
